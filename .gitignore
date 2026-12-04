@@ -1,0 +1,19 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+backend/data/raw/
+backend/data/uploads/
+backend/.cache/
+.pytest_cache/
+infra/local/
+
+# not published: papers, reports, filing documents, audit sheets (kept locally)
+docs/
+# run logs and local tool settings
+*.log
+.claude/
+# other groups' work kept in this folder, not part of AyurEvidence
+friends_*/

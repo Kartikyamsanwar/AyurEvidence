@@ -1,0 +1,1228 @@
+{
+  "_note": "Curated seed terminology + graph facts. Everything under 'traditional' is a SEED SUMMARY authored for the prototype and is stored with curation_status='seed_unverified' until the team checks it against the Ayurvedic Pharmacopoeia of India (API) monographs / classical texts. All efficacy and safety evidence text is fetched live from PubMed and openFDA by the seeder (real records with PMIDs / FDA set IDs).",
+  "conditions": [
+    {
+      "name": "Stress and anxiety",
+      "synonyms": [
+        "stress",
+        "anxiety",
+        "chronic stress",
+        "perceived stress",
+        "psychological stress",
+        "generalized anxiety disorder",
+        "GAD",
+        "Chittodvega",
+        "tension",
+        "worry",
+        "nervousness"
+      ]
+    },
+    {
+      "name": "Insomnia",
+      "synonyms": [
+        "sleep",
+        "sleeplessness",
+        "poor sleep",
+        "sleep quality",
+        "Anidra",
+        "Nidranasha",
+        "can't sleep",
+        "cannot sleep",
+        "neend nahi"
+      ]
+    },
+    {
+      "name": "Type 2 diabetes",
+      "synonyms": [
+        "diabetes",
+        "type 2 diabetes mellitus",
+        "T2DM",
+        "hyperglycemia",
+        "blood sugar",
+        "Madhumeha",
+        "Prameha"
+      ]
+    },
+    {
+      "name": "Osteoarthritis",
+      "synonyms": [
+        "knee osteoarthritis",
+        "joint pain",
+        "arthritis pain",
+        "Sandhivata",
+        "knee pain",
+        "joint stiffness",
+        "jodon ka dard"
+      ]
+    },
+    {
+      "name": "Rheumatoid arthritis",
+      "synonyms": [
+        "RA",
+        "inflammatory arthritis",
+        "Amavata"
+      ]
+    },
+    {
+      "name": "Hyperlipidemia",
+      "synonyms": [
+        "high cholesterol",
+        "dyslipidemia",
+        "hypercholesterolemia",
+        "cholesterol",
+        "Medoroga"
+      ]
+    },
+    {
+      "name": "Hypertension",
+      "synonyms": [
+        "high blood pressure",
+        "blood pressure",
+        "BP"
+      ]
+    },
+    {
+      "name": "Heart failure and angina",
+      "synonyms": [
+        "heart failure",
+        "angina",
+        "coronary artery disease",
+        "heart disease",
+        "cardiac",
+        "Hridroga"
+      ]
+    },
+    {
+      "name": "Constipation",
+      "synonyms": [
+        "chronic constipation",
+        "bowel movement",
+        "Vibandha",
+        "kabz",
+        "hard stools"
+      ]
+    },
+    {
+      "name": "Hyperacidity and GERD",
+      "synonyms": [
+        "GERD",
+        "acid reflux",
+        "dyspepsia",
+        "heartburn",
+        "functional dyspepsia",
+        "Amlapitta",
+        "acidity",
+        "gas",
+        "indigestion",
+        "stomach burning"
+      ]
+    },
+    {
+      "name": "Memory and cognition",
+      "synonyms": [
+        "memory",
+        "cognitive function",
+        "cognition",
+        "cognitive decline",
+        "Alzheimer's disease",
+        "dementia",
+        "Smritinasha"
+      ]
+    },
+    {
+      "name": "Subclinical hypothyroidism",
+      "synonyms": [
+        "hypothyroidism",
+        "thyroid",
+        "underactive thyroid"
+      ]
+    },
+    {
+      "name": "Gingivitis and dental plaque",
+      "synonyms": [
+        "gingivitis",
+        "dental plaque",
+        "gum disease",
+        "oral health"
+      ]
+    },
+    {
+      "name": "Nausea",
+      "synonyms": [
+        "nausea and vomiting",
+        "morning sickness",
+        "pregnancy nausea",
+        "motion sickness",
+        "vomiting",
+        "ulti",
+        "feeling sick"
+      ]
+    },
+    {
+      "name": "Fever",
+      "synonyms": [
+        "Jwara",
+        "pyrexia",
+        "high temperature",
+        "temperature",
+        "feverish",
+        "bukhar",
+        "viral fever"
+      ]
+    },
+    {
+      "name": "Lactation insufficiency",
+      "synonyms": [
+        "lactation",
+        "breast milk",
+        "galactagogue",
+        "Stanya kshaya"
+      ]
+    },
+    {
+      "name": "Skin disorders",
+      "synonyms": [
+        "skin disease",
+        "eczema",
+        "psoriasis",
+        "acne",
+        "Kushtha",
+        "rash",
+        "itching",
+        "skin allergy"
+      ]
+    },
+    {
+      "name": "Respiratory disorders",
+      "synonyms": [
+        "cough",
+        "asthma",
+        "bronchitis",
+        "Kasa",
+        "Shwasa",
+        "khansi",
+        "wheezing"
+      ]
+    },
+    {
+      "name": "General weakness",
+      "synonyms": [
+        "weakness",
+        "fatigue",
+        "debility",
+        "vitality",
+        "Daurbalya",
+        "tiredness",
+        "low energy",
+        "kamzori"
+      ]
+    },
+    {
+      "name": "Headache",
+      "synonyms": [
+        "head ache",
+        "migraine",
+        "head pain",
+        "sir dard",
+        "Shirahshoola"
+      ]
+    },
+    {
+      "name": "Common cold",
+      "synonyms": [
+        "cold",
+        "runny nose",
+        "blocked nose",
+        "sore throat",
+        "flu",
+        "sneezing",
+        "sardi",
+        "jukam",
+        "Pratishyaya"
+      ]
+    },
+    {
+      "name": "Diarrhea",
+      "synonyms": [
+        "diarrhoea",
+        "loose motions",
+        "loose stools",
+        "upset stomach",
+        "dast",
+        "Atisara"
+      ]
+    }
+  ],
+  "doshas": [
+    "Vata",
+    "Pitta",
+    "Kapha"
+  ],
+  "plants": [
+    {
+      "name": "Ashwagandha",
+      "latin": "Withania somnifera",
+      "sanskrit": "Ashwagandha",
+      "part_used": "root",
+      "synonyms": [
+        "winter cherry",
+        "Indian ginseng",
+        "KSM-66"
+      ],
+      "constituents": [
+        "Withanolides",
+        "Withaferin A",
+        "Withanone"
+      ],
+      "pacifies": [
+        "Vata",
+        "Kapha"
+      ],
+      "traditional": {
+        "category": "Rasayana (rejuvenative), Balya (strength-promoting)",
+        "uses": [
+          "General weakness",
+          "Insomnia",
+          "Stress and anxiety"
+        ],
+        "classical_terms": "Daurbalya, Kshaya, Vataroga, Anidra"
+      },
+      "studied_for": {
+        "Stress and anxiety": "Withania somnifera[tiab] AND (stress[tiab] OR anxiety[tiab])",
+        "Insomnia": "Withania somnifera[tiab] AND (sleep[tiab] OR insomnia[tiab])",
+        "Subclinical hypothyroidism": "Withania somnifera[tiab] AND thyroid[tiab]"
+      },
+      "safety": [
+        {
+          "type": "adverse_event",
+          "event": "Drug-induced liver injury",
+          "query": "Withania somnifera[tiab] AND (liver injury[tiab] OR hepatotoxicity[tiab])"
+        }
+      ],
+      "interactions": [
+        {
+          "drug": "Levothyroxine",
+          "effect": "May raise thyroid hormone levels; additive effect with thyroid replacement (monitor TSH)."
+        },
+        {
+          "drug": "Zolpidem",
+          "effect": "Possible additive sedation with sedative-hypnotics."
+        }
+      ],
+      "caers_term": "ASHWAGANDHA"
+    },
+    {
+      "name": "Haridra",
+      "latin": "Curcuma longa",
+      "sanskrit": "Haridra",
+      "part_used": "rhizome",
+      "synonyms": [
+        "turmeric",
+        "curcumin",
+        "curcuminoids"
+      ],
+      "constituents": [
+        "Curcumin",
+        "Demethoxycurcumin",
+        "Ar-turmerone"
+      ],
+      "pacifies": [
+        "Kapha",
+        "Pitta"
+      ],
+      "traditional": {
+        "category": "Kushthaghna (skin-protective), Pramehaghna (anti-diabetic), Shothahara (anti-inflammatory)",
+        "uses": [
+          "Skin disorders",
+          "Type 2 diabetes",
+          "Osteoarthritis"
+        ],
+        "classical_terms": "Kushtha, Prameha, Shotha"
+      },
+      "studied_for": {
+        "Osteoarthritis": "(curcumin[tiab] OR Curcuma longa[tiab] OR turmeric[tiab]) AND osteoarthritis[tiab]",
+        "Type 2 diabetes": "(curcumin[tiab] OR turmeric[tiab]) AND (type 2 diabetes[tiab] OR glycemic[tiab])"
+      },
+      "safety": [
+        {
+          "type": "adverse_event",
+          "event": "Drug-induced liver injury",
+          "query": "(turmeric[tiab] OR curcumin[tiab]) AND (liver injury[tiab] OR hepatitis[tiab])"
+        }
+      ],
+      "interactions": [
+        {
+          "drug": "Warfarin",
+          "effect": "Reported potentiation of anticoagulation / bleeding risk.",
+          "query": "(curcumin[tiab] OR turmeric[tiab]) AND warfarin[tiab]"
+        }
+      ],
+      "caers_term": "TURMERIC"
+    },
+    {
+      "name": "Guduchi",
+      "latin": "Tinospora cordifolia",
+      "sanskrit": "Guduchi",
+      "part_used": "stem",
+      "synonyms": [
+        "Giloy",
+        "Amrita",
+        "heart-leaved moonseed"
+      ],
+      "constituents": [
+        "Tinosporaside",
+        "Cordifolioside A",
+        "Berberine"
+      ],
+      "pacifies": [
+        "Vata",
+        "Pitta",
+        "Kapha"
+      ],
+      "traditional": {
+        "category": "Rasayana, Jwaraghna (antipyretic)",
+        "uses": [
+          "Fever",
+          "Type 2 diabetes",
+          "Skin disorders"
+        ],
+        "classical_terms": "Jwara, Prameha, Kushtha"
+      },
+      "studied_for": {
+        "Type 2 diabetes": "Tinospora cordifolia[tiab] AND (diabetes[tiab] OR glucose[tiab])",
+        "Fever": "Tinospora cordifolia[tiab] AND (fever[tiab] OR febrile[tiab] OR dengue[tiab])"
+      },
+      "safety": [
+        {
+          "type": "adverse_event",
+          "event": "Drug-induced liver injury",
+          "query": "Tinospora cordifolia[tiab] AND (liver injury[tiab] OR hepatitis[tiab] OR hepatotoxicity[tiab])"
+        }
+      ],
+      "interactions": [],
+      "caers_term": "GILOY"
+    },
+    {
+      "name": "Brahmi",
+      "latin": "Bacopa monnieri",
+      "sanskrit": "Brahmi",
+      "part_used": "whole plant",
+      "synonyms": [
+        "Bacopa",
+        "water hyssop",
+        "Bacopa monniera"
+      ],
+      "constituents": [
+        "Bacoside A",
+        "Bacopaside I"
+      ],
+      "pacifies": [
+        "Vata",
+        "Kapha"
+      ],
+      "traditional": {
+        "category": "Medhya Rasayana (intellect-promoting)",
+        "uses": [
+          "Memory and cognition",
+          "Stress and anxiety"
+        ],
+        "classical_terms": "Medhya, Smriti, Unmada"
+      },
+      "studied_for": {
+        "Memory and cognition": "(Bacopa monnieri[tiab] OR Bacopa monniera[tiab]) AND (memory[tiab] OR cognit*[tiab])"
+      },
+      "safety": [
+        {
+          "type": "adverse_event",
+          "event": "Gastrointestinal upset",
+          "query": "Bacopa monnieri[tiab] AND (adverse[tiab] OR safety[tiab]) AND (randomized controlled trial[pt] OR systematic review[pt])"
+        }
+      ],
+      "interactions": [],
+      "caers_term": "BACOPA"
+    },
+    {
+      "name": "Tulsi",
+      "latin": "Ocimum tenuiflorum",
+      "sanskrit": "Tulasi",
+      "part_used": "leaf",
+      "synonyms": [
+        "holy basil",
+        "Ocimum sanctum",
+        "Tulasi"
+      ],
+      "constituents": [
+        "Eugenol",
+        "Ursolic acid",
+        "Rosmarinic acid"
+      ],
+      "pacifies": [
+        "Kapha",
+        "Vata"
+      ],
+      "traditional": {
+        "category": "Kasahara (anti-tussive), Shwasahara",
+        "uses": [
+          "Respiratory disorders",
+          "Fever",
+          "Stress and anxiety",
+          "Common cold"
+        ],
+        "classical_terms": "Kasa, Shwasa, Jwara"
+      },
+      "studied_for": {
+        "Stress and anxiety": "(Ocimum sanctum[tiab] OR Ocimum tenuiflorum[tiab] OR holy basil[tiab]) AND (stress[tiab] OR clinical[tiab])",
+        "Fever": "(Ocimum sanctum[tiab] OR Ocimum tenuiflorum[tiab] OR holy basil[tiab]) AND (fever[tiab] OR immun*[tiab] OR infection*[tiab])"
+      },
+      "safety": [],
+      "interactions": [],
+      "caers_term": "HOLY BASIL"
+    },
+    {
+      "name": "Guggulu",
+      "latin": "Commiphora wightii",
+      "sanskrit": "Guggulu",
+      "part_used": "oleo-gum resin",
+      "synonyms": [
+        "guggul",
+        "guggulipid",
+        "Commiphora mukul",
+        "guggulsterone"
+      ],
+      "constituents": [
+        "Z-Guggulsterone",
+        "E-Guggulsterone"
+      ],
+      "pacifies": [
+        "Vata",
+        "Kapha"
+      ],
+      "traditional": {
+        "category": "Medohara (fat-reducing), Shothahara",
+        "uses": [
+          "Hyperlipidemia",
+          "Rheumatoid arthritis",
+          "Osteoarthritis"
+        ],
+        "classical_terms": "Medoroga, Amavata, Sandhivata"
+      },
+      "studied_for": {
+        "Hyperlipidemia": "(guggul*[tiab] OR Commiphora[tiab]) AND (cholesterol[tiab] OR hyperlipid*[tiab] OR lipid[tiab])",
+        "Osteoarthritis": "(guggul*[tiab] OR Commiphora[tiab]) AND osteoarthritis[tiab]"
+      },
+      "safety": [
+        {
+          "type": "adverse_event",
+          "event": "Skin rash (hypersensitivity)",
+          "query": "guggul*[tiab] AND (rash[tiab] OR hypersensitivity[tiab] OR adverse[tiab])"
+        }
+      ],
+      "interactions": [
+        {
+          "drug": "Propranolol",
+          "effect": "Reported reduction in bioavailability of propranolol and diltiazem.",
+          "query": "guggul*[tiab] AND (propranolol[tiab] OR diltiazem[tiab])"
+        }
+      ],
+      "caers_term": "GUGGUL"
+    },
+    {
+      "name": "Arjuna",
+      "latin": "Terminalia arjuna",
+      "sanskrit": "Arjuna",
+      "part_used": "stem bark",
+      "synonyms": [
+        "arjun",
+        "arjuna bark"
+      ],
+      "constituents": [
+        "Arjunolic acid",
+        "Arjunic acid",
+        "Arjunetin"
+      ],
+      "pacifies": [
+        "Kapha",
+        "Pitta"
+      ],
+      "traditional": {
+        "category": "Hridya (cardio-tonic)",
+        "uses": [
+          "Heart failure and angina",
+          "Hypertension"
+        ],
+        "classical_terms": "Hridroga"
+      },
+      "studied_for": {
+        "Heart failure and angina": "Terminalia arjuna[tiab] AND (heart[tiab] OR angina[tiab] OR cardiac[tiab])"
+      },
+      "safety": [],
+      "interactions": [],
+      "caers_term": "ARJUNA"
+    },
+    {
+      "name": "Gudmar",
+      "latin": "Gymnema sylvestre",
+      "sanskrit": "Meshashringi",
+      "part_used": "leaf",
+      "synonyms": [
+        "Gymnema",
+        "gurmar",
+        "Meshashringi",
+        "sugar destroyer"
+      ],
+      "constituents": [
+        "Gymnemic acids",
+        "Gurmarin"
+      ],
+      "pacifies": [
+        "Kapha"
+      ],
+      "traditional": {
+        "category": "Madhumehaghna (anti-diabetic)",
+        "uses": [
+          "Type 2 diabetes"
+        ],
+        "classical_terms": "Madhumeha"
+      },
+      "studied_for": {
+        "Type 2 diabetes": "Gymnema sylvestre[tiab] AND (diabetes[tiab] OR glucose[tiab] OR glycemic[tiab])"
+      },
+      "safety": [
+        {
+          "type": "adverse_event",
+          "event": "Drug-induced liver injury",
+          "query": "Gymnema[tiab] AND (hepatitis[tiab] OR liver injury[tiab])"
+        }
+      ],
+      "interactions": [
+        {
+          "drug": "Metformin",
+          "effect": "Additive glucose-lowering; risk of hypoglycaemia with antidiabetic drugs (pharmacodynamic)."
+        }
+      ],
+      "caers_term": "GYMNEMA"
+    },
+    {
+      "name": "Yashtimadhu",
+      "latin": "Glycyrrhiza glabra",
+      "sanskrit": "Yashtimadhu",
+      "part_used": "root",
+      "synonyms": [
+        "licorice",
+        "liquorice",
+        "mulethi",
+        "glycyrrhizin"
+      ],
+      "constituents": [
+        "Glycyrrhizin",
+        "Glabridin",
+        "Liquiritin"
+      ],
+      "pacifies": [
+        "Vata",
+        "Pitta"
+      ],
+      "traditional": {
+        "category": "Kanthya (soothing to throat), Amlapittahara",
+        "uses": [
+          "Hyperacidity and GERD",
+          "Respiratory disorders",
+          "Common cold"
+        ],
+        "classical_terms": "Amlapitta, Kasa"
+      },
+      "studied_for": {
+        "Hyperacidity and GERD": "(Glycyrrhiza glabra[tiab] OR licorice[tiab]) AND (dyspepsia[tiab] OR reflux[tiab] OR GERD[tiab])"
+      },
+      "safety": [
+        {
+          "type": "adverse_event",
+          "event": "Hypokalaemia / pseudohyperaldosteronism",
+          "query": "(licorice[tiab] OR liquorice[tiab] OR glycyrrhiz*[tiab]) AND (hypokalemia[tiab] OR pseudohyperaldosteronism[tiab])"
+        }
+      ],
+      "interactions": [
+        {
+          "drug": "Amlodipine",
+          "effect": "Glycyrrhizin-induced sodium retention can raise blood pressure and oppose antihypertensive therapy."
+        }
+      ],
+      "caers_term": "LICORICE"
+    },
+    {
+      "name": "Shatavari",
+      "latin": "Asparagus racemosus",
+      "sanskrit": "Shatavari",
+      "part_used": "root",
+      "synonyms": [
+        "Asparagus racemosus root",
+        "satavar"
+      ],
+      "constituents": [
+        "Shatavarin IV",
+        "Racemosol"
+      ],
+      "pacifies": [
+        "Vata",
+        "Pitta"
+      ],
+      "traditional": {
+        "category": "Rasayana, Stanyajanana (galactagogue)",
+        "uses": [
+          "Lactation insufficiency",
+          "General weakness"
+        ],
+        "classical_terms": "Stanya kshaya, Daurbalya"
+      },
+      "studied_for": {
+        "Lactation insufficiency": "Asparagus racemosus[tiab] AND (lactation[tiab] OR milk[tiab] OR galactagogue[tiab])"
+      },
+      "safety": [],
+      "interactions": [],
+      "caers_term": "SHATAVARI"
+    },
+    {
+      "name": "Nimba",
+      "latin": "Azadirachta indica",
+      "sanskrit": "Nimba",
+      "part_used": "leaf, bark, seed oil",
+      "synonyms": [
+        "neem",
+        "neem oil",
+        "margosa"
+      ],
+      "constituents": [
+        "Azadirachtin",
+        "Nimbin",
+        "Nimbidin"
+      ],
+      "pacifies": [
+        "Kapha",
+        "Pitta"
+      ],
+      "traditional": {
+        "category": "Kushthaghna, Krimighna (anti-parasitic)",
+        "uses": [
+          "Skin disorders",
+          "Gingivitis and dental plaque"
+        ],
+        "classical_terms": "Kushtha, Krimi"
+      },
+      "studied_for": {
+        "Gingivitis and dental plaque": "(Azadirachta indica[tiab] OR neem[tiab]) AND (plaque[tiab] OR gingivitis[tiab])"
+      },
+      "safety": [
+        {
+          "type": "adverse_event",
+          "event": "Neem oil poisoning (encephalopathy in children)",
+          "query": "neem oil[tiab] AND (poisoning[tiab] OR toxicity[tiab] OR encephalopathy[tiab])"
+        }
+      ],
+      "interactions": [],
+      "caers_term": "NEEM"
+    },
+    {
+      "name": "Shunthi",
+      "latin": "Zingiber officinale",
+      "sanskrit": "Shunthi",
+      "part_used": "dried rhizome",
+      "synonyms": [
+        "ginger",
+        "dry ginger",
+        "Sunthi"
+      ],
+      "constituents": [
+        "6-Gingerol",
+        "6-Shogaol",
+        "Zingerone"
+      ],
+      "pacifies": [
+        "Vata",
+        "Kapha"
+      ],
+      "traditional": {
+        "category": "Dipana-Pachana (digestive), Amapachana",
+        "uses": [
+          "Nausea",
+          "Rheumatoid arthritis",
+          "Osteoarthritis",
+          "Common cold",
+          "Headache"
+        ],
+        "classical_terms": "Agnimandya, Amavata, Chhardi"
+      },
+      "studied_for": {
+        "Nausea": "(Zingiber officinale[tiab] OR ginger[ti]) AND (nausea[tiab] OR vomiting[tiab])",
+        "Osteoarthritis": "(Zingiber officinale[tiab] OR ginger[ti]) AND osteoarthritis[tiab]",
+        "Headache": "(Zingiber officinale[tiab] OR ginger[ti]) AND (migraine[tiab] OR headache[tiab])"
+      },
+      "safety": [],
+      "interactions": [
+        {
+          "drug": "Warfarin",
+          "effect": "Theoretical antiplatelet effect; monitor INR with high-dose ginger."
+        }
+      ],
+      "caers_term": "GINGER"
+    },
+    {
+      "name": "Amalaki",
+      "latin": "Phyllanthus emblica",
+      "sanskrit": "Amalaki",
+      "part_used": "fruit",
+      "synonyms": [
+        "amla",
+        "Indian gooseberry",
+        "Emblica officinalis"
+      ],
+      "constituents": [
+        "Ascorbic acid",
+        "Emblicanin A",
+        "Gallic acid"
+      ],
+      "pacifies": [
+        "Vata",
+        "Pitta",
+        "Kapha"
+      ],
+      "traditional": {
+        "category": "Rasayana, Vayasthapana (anti-ageing)",
+        "uses": [
+          "Hyperacidity and GERD",
+          "Type 2 diabetes",
+          "General weakness"
+        ],
+        "classical_terms": "Amlapitta, Prameha, Rasayana"
+      },
+      "studied_for": {
+        "Hyperlipidemia": "(Emblica officinalis[tiab] OR Phyllanthus emblica[tiab] OR amla[tiab]) AND (lipid[tiab] OR cholesterol[tiab])"
+      },
+      "safety": [],
+      "interactions": [],
+      "caers_term": "AMLA"
+    },
+    {
+      "name": "Bibhitaki",
+      "latin": "Terminalia bellirica",
+      "sanskrit": "Bibhitaki",
+      "part_used": "fruit",
+      "synonyms": [
+        "baheda",
+        "Terminalia bellerica"
+      ],
+      "constituents": [
+        "Gallic acid",
+        "Ellagic acid",
+        "Chebulagic acid"
+      ],
+      "pacifies": [
+        "Kapha"
+      ],
+      "traditional": {
+        "category": "Kasahara, Bhedana (laxative)",
+        "uses": [
+          "Respiratory disorders",
+          "Constipation"
+        ],
+        "classical_terms": "Kasa, Vibandha"
+      },
+      "studied_for": {},
+      "safety": [],
+      "interactions": []
+    },
+    {
+      "name": "Haritaki",
+      "latin": "Terminalia chebula",
+      "sanskrit": "Haritaki",
+      "part_used": "fruit",
+      "synonyms": [
+        "harad",
+        "chebulic myrobalan"
+      ],
+      "constituents": [
+        "Chebulagic acid",
+        "Chebulinic acid",
+        "Gallic acid"
+      ],
+      "pacifies": [
+        "Vata",
+        "Pitta",
+        "Kapha"
+      ],
+      "traditional": {
+        "category": "Anulomana (carminative laxative), Rasayana",
+        "uses": [
+          "Constipation"
+        ],
+        "classical_terms": "Vibandha"
+      },
+      "studied_for": {},
+      "safety": [],
+      "interactions": []
+    },
+    {
+      "name": "Pippali",
+      "latin": "Piper longum",
+      "sanskrit": "Pippali",
+      "part_used": "fruit",
+      "synonyms": [
+        "long pepper",
+        "piperine"
+      ],
+      "constituents": [
+        "Piperine",
+        "Piperlongumine"
+      ],
+      "pacifies": [
+        "Vata",
+        "Kapha"
+      ],
+      "traditional": {
+        "category": "Dipana, Kasahara, Rasayana",
+        "uses": [
+          "Respiratory disorders",
+          "Common cold"
+        ],
+        "classical_terms": "Kasa, Shwasa, Agnimandya"
+      },
+      "studied_for": {},
+      "safety": [],
+      "interactions": [
+        {
+          "drug": "Phenytoin",
+          "effect": "Piperine inhibits CYP3A4 / P-glycoprotein and can raise plasma levels of co-administered drugs.",
+          "query": "piperine[tiab] AND (pharmacokinetic*[tiab] OR bioavailability[tiab]) AND (phenytoin[tiab] OR drug interaction[tiab])"
+        }
+      ]
+    },
+    {
+      "name": "Maricha",
+      "latin": "Piper nigrum",
+      "sanskrit": "Maricha",
+      "part_used": "fruit",
+      "synonyms": [
+        "black pepper"
+      ],
+      "constituents": [
+        "Piperine"
+      ],
+      "pacifies": [
+        "Vata",
+        "Kapha"
+      ],
+      "traditional": {
+        "category": "Dipana, Kaphahara",
+        "uses": [
+          "Respiratory disorders"
+        ],
+        "classical_terms": "Agnimandya, Kasa"
+      },
+      "studied_for": {},
+      "safety": [],
+      "interactions": []
+    },
+    {
+      "name": "Bilva",
+      "latin": "Aegle marmelos",
+      "sanskrit": "Bilva",
+      "part_used": "unripe fruit",
+      "synonyms": [
+        "bael",
+        "bael fruit",
+        "bel"
+      ],
+      "constituents": [
+        "Marmelosin",
+        "Aegeline"
+      ],
+      "pacifies": [
+        "Vata",
+        "Kapha"
+      ],
+      "traditional": {
+        "category": "Grahi (absorbent), Sangrahi (anti-diarrhoeal)",
+        "uses": [
+          "Diarrhea"
+        ],
+        "classical_terms": "Atisara, Grahani"
+      },
+      "studied_for": {
+        "Diarrhea": "Aegle marmelos[tiab] AND (diarrh*[tiab] OR dysentery[tiab] OR bowel[tiab])"
+      },
+      "safety": [],
+      "interactions": [],
+      "caers_term": "BAEL"
+    },
+    {
+      "name": "Kutaja",
+      "latin": "Holarrhena pubescens",
+      "sanskrit": "Kutaja",
+      "part_used": "stem bark",
+      "synonyms": [
+        "Holarrhena antidysenterica",
+        "kurchi",
+        "Kutaj"
+      ],
+      "constituents": [
+        "Conessine",
+        "Kurchine"
+      ],
+      "pacifies": [
+        "Kapha",
+        "Pitta"
+      ],
+      "traditional": {
+        "category": "Stambhana (anti-diarrhoeal), Atisaraghna",
+        "uses": [
+          "Diarrhea"
+        ],
+        "classical_terms": "Atisara, Pravahika"
+      },
+      "studied_for": {
+        "Diarrhea": "(Holarrhena antidysenterica[tiab] OR Holarrhena pubescens[tiab]) AND (diarrh*[tiab] OR dysentery[tiab])"
+      },
+      "safety": [],
+      "interactions": []
+    }
+  ],
+  "formulations": [
+    {
+      "name": "Triphala",
+      "sanskrit": "Triphala",
+      "contains": [
+        "Amalaki",
+        "Bibhitaki",
+        "Haritaki"
+      ],
+      "synonyms": [
+        "Triphala churna",
+        "three fruits"
+      ],
+      "pacifies": [
+        "Vata",
+        "Pitta",
+        "Kapha"
+      ],
+      "traditional": {
+        "category": "Rasayana, Anulomana (mild laxative)",
+        "uses": [
+          "Constipation",
+          "Gingivitis and dental plaque"
+        ],
+        "classical_terms": "Vibandha, Rasayana"
+      },
+      "studied_for": {
+        "Constipation": "Triphala[tiab] AND (constipation[tiab] OR bowel[tiab] OR laxative[tiab])",
+        "Gingivitis and dental plaque": "Triphala[tiab] AND (plaque[tiab] OR gingivitis[tiab] OR mouthwash[tiab])"
+      },
+      "safety": [],
+      "interactions": []
+    },
+    {
+      "name": "Trikatu",
+      "sanskrit": "Trikatu",
+      "contains": [
+        "Shunthi",
+        "Maricha",
+        "Pippali"
+      ],
+      "synonyms": [
+        "Trikatu churna",
+        "three pungents"
+      ],
+      "pacifies": [
+        "Kapha",
+        "Vata"
+      ],
+      "traditional": {
+        "category": "Dipana-Pachana, bio-enhancer (Yogavahi)",
+        "uses": [
+          "Respiratory disorders"
+        ],
+        "classical_terms": "Agnimandya, Kasa"
+      },
+      "studied_for": {},
+      "safety": [],
+      "interactions": []
+    },
+    {
+      "name": "Ayurvedic herbo-mineral (Rasa Shastra) products",
+      "sanskrit": "Rasaushadhi",
+      "contains": [],
+      "synonyms": [
+        "Rasa Shastra",
+        "bhasma",
+        "herbo-mineral",
+        "Ayurvedic metals"
+      ],
+      "pacifies": [],
+      "traditional": {
+        "category": "Metal/mineral-containing preparations (bhasma)",
+        "uses": [],
+        "classical_terms": "Rasaushadhi, Bhasma"
+      },
+      "studied_for": {},
+      "safety": [
+        {
+          "type": "contamination",
+          "event": "Heavy-metal (lead, mercury, arsenic) toxicity",
+          "query": "Ayurvedic[tiab] AND (lead poisoning[tiab] OR heavy metal*[tiab])"
+        }
+      ],
+      "interactions": []
+    }
+  ],
+  "drugs": [
+    {
+      "name": "Metformin",
+      "indicated_for": [
+        "Type 2 diabetes"
+      ],
+      "review_query": "metformin[ti] AND type 2 diabetes[tiab] AND (meta-analysis[pt] OR systematic review[pt])"
+    },
+    {
+      "name": "Atorvastatin",
+      "indicated_for": [
+        "Hyperlipidemia"
+      ],
+      "review_query": "statin*[ti] AND (cholesterol[tiab] OR cardiovascular[tiab]) AND (meta-analysis[pt])"
+    },
+    {
+      "name": "Ibuprofen",
+      "indicated_for": [
+        "Osteoarthritis",
+        "Fever",
+        "Headache"
+      ],
+      "review_query": "(NSAID*[ti] OR ibuprofen[ti]) AND knee osteoarthritis[tiab] AND (meta-analysis[pt] OR systematic review[pt])"
+    },
+    {
+      "name": "Sertraline",
+      "indicated_for": [
+        "Stress and anxiety"
+      ],
+      "review_query": "(SSRI*[tiab] OR sertraline[tiab]) AND generalized anxiety disorder[tiab] AND (meta-analysis[pt])"
+    },
+    {
+      "name": "Zolpidem",
+      "indicated_for": [
+        "Insomnia"
+      ],
+      "review_query": "(zolpidem[tiab] OR hypnotic*[tiab]) AND insomnia[ti] AND (meta-analysis[pt] OR systematic review[pt])"
+    },
+    {
+      "name": "Lactulose",
+      "indicated_for": [
+        "Constipation"
+      ],
+      "review_query": "(lactulose[tiab] OR polyethylene glycol[tiab]) AND chronic constipation[tiab] AND (meta-analysis[pt] OR systematic review[pt])"
+    },
+    {
+      "name": "Omeprazole",
+      "indicated_for": [
+        "Hyperacidity and GERD"
+      ],
+      "review_query": "proton pump inhibitor*[tiab] AND (GERD[tiab] OR reflux[tiab]) AND (meta-analysis[pt])"
+    },
+    {
+      "name": "Donepezil",
+      "indicated_for": [
+        "Memory and cognition"
+      ],
+      "review_query": "donepezil[ti] AND (Alzheimer*[tiab] OR dementia[tiab]) AND (meta-analysis[pt] OR systematic review[pt])"
+    },
+    {
+      "name": "Methotrexate",
+      "indicated_for": [
+        "Rheumatoid arthritis"
+      ],
+      "review_query": "methotrexate[ti] AND rheumatoid arthritis[tiab] AND (meta-analysis[pt] OR systematic review[pt])"
+    },
+    {
+      "name": "Amlodipine",
+      "indicated_for": [
+        "Hypertension"
+      ],
+      "review_query": "amlodipine[ti] AND hypertension[tiab] AND (meta-analysis[pt] OR systematic review[pt])"
+    },
+    {
+      "name": "Levothyroxine",
+      "indicated_for": [
+        "Subclinical hypothyroidism"
+      ],
+      "review_query": "(levothyroxine[tiab] OR thyroid hormone[tiab]) AND subclinical hypothyroidism[ti] AND (meta-analysis[pt] OR systematic review[pt])"
+    },
+    {
+      "name": "Warfarin",
+      "indicated_for": [],
+      "review_query": null
+    },
+    {
+      "name": "Propranolol",
+      "indicated_for": [
+        "Hypertension"
+      ],
+      "review_query": null
+    },
+    {
+      "name": "Phenytoin",
+      "indicated_for": [],
+      "review_query": null
+    },
+    {
+      "name": "Chlorhexidine",
+      "indicated_for": [
+        "Gingivitis and dental plaque"
+      ],
+      "review_query": "chlorhexidine[ti] AND (plaque[tiab] OR gingivitis[tiab]) AND (meta-analysis[pt] OR systematic review[pt])"
+    },
+    {
+      "name": "Ondansetron",
+      "indicated_for": [
+        "Nausea"
+      ],
+      "review_query": "ondansetron[ti] AND nausea[tiab] AND (meta-analysis[pt] OR systematic review[pt])"
+    },
+    {
+      "name": "Ivabradine",
+      "indicated_for": [
+        "Heart failure and angina"
+      ],
+      "review_query": null
+    },
+    {
+      "name": "Acetaminophen",
+      "indicated_for": [
+        "Fever",
+        "Headache"
+      ],
+      "synonyms": [
+        "paracetamol",
+        "Tylenol",
+        "Crocin",
+        "Dolo"
+      ],
+      "review_query": "(paracetamol[ti] OR acetaminophen[ti]) AND (fever[tiab] OR febrile[tiab]) AND (meta-analysis[pt] OR systematic review[pt])"
+    },
+    {
+      "name": "Loperamide",
+      "indicated_for": [
+        "Diarrhea"
+      ],
+      "synonyms": [
+        "Imodium"
+      ],
+      "review_query": "loperamide[ti] AND diarrh*[tiab] AND (meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt])"
+    },
+    {
+      "name": "Dextromethorphan",
+      "indicated_for": [
+        "Common cold"
+      ],
+      "synonyms": [
+        "cough syrup"
+      ],
+      "review_query": "(dextromethorphan[tiab] OR over-the-counter cough[tiab]) AND (cough[tiab] OR common cold[tiab]) AND (systematic review[pt] OR meta-analysis[pt])"
+    }
+  ]
+}

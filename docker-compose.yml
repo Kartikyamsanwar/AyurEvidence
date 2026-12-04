@@ -1,0 +1,60 @@
+# AyurEvidence — database stack
+# PostgreSQL : evidence schema, claims, agent runs, evaluation results
+# Qdrant     : vector search over evidence passages (BGE embeddings)
+# Neo4j      : knowledge graph (plants / formulations / phytochemicals / conditions / drugs / ADRs)
+#
+# Memory limits are deliberately small so the stack runs on an 8 GB laptop.
+
+name: ayurevidence
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: ayur-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-ayurevidence}
+      POSTGRES_USER: ${POSTGRES_USER:-ayur}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-ayur_dev_pw}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    command: ["postgres", "-c", "shared_buffers=64MB", "-c", "max_connections=40"]
+    mem_limit: 384m
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-ayur} -d ${POSTGRES_DB:-ayurevidence}"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  qdrant:
+    image: qdrant/qdrant:v1.12.4
+    container_name: ayur-qdrant
+    restart: unless-stopped
+    ports:
+      - "${QDRANT_PORT:-6333}:6333"
+    volumes:
+      - qdrant_data:/qdrant/storage
+    mem_limit: 512m
+
+  neo4j:
+    image: neo4j:5.24-community
+    container_name: ayur-neo4j
+    restart: unless-stopped
+    environment:
+      NEO4J_AUTH: ${NEO4J_USER:-neo4j}/${NEO4J_PASSWORD:-ayur_dev_pw}
+      NEO4J_server_memory_heap_initial__size: 256m
+      NEO4J_server_memory_heap_max__size: 512m
+      NEO4J_server_memory_pagecache_size: 128m
+    ports:
+      - "${NEO4J_HTTP_PORT:-7474}:7474"
+      - "${NEO4J_BOLT_PORT:-7687}:7687"
+    volumes:
+      - neo4j_data:/data
+    mem_limit: 900m
+
+volumes:
+  pg_data:
+  qdrant_data:
+  neo4j_data:
