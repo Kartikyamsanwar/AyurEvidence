@@ -3,6 +3,7 @@
 from types import SimpleNamespace
 
 from app.agents.intent import classify
+from app.agents.pipeline import _route_intent
 from app.agents.synthesis import offline_synthesis
 from app.agents.verifier import needs_retry, precheck
 from app.evaluation.metrics import _prf
@@ -39,6 +40,11 @@ def test_intent_rules():
     assert classify("Ashwagandha versus sertraline for anxiety", [m("plant"), m("drug")]) == "comparative"
     assert classify("Which features are associated with Pitta dosha?", []) == "analysis"
     assert classify("Tell me about Brahmi", [m("plant")]) == "general"
+
+
+def test_pipeline_routes_analysis_separately_from_evidence_queries():
+    assert _route_intent({"intent": "analysis"}) == ["data_analysis"]
+    assert _route_intent({"intent": "symptom"}) == ["ayurveda_evidence", "modern_evidence"]
 
 
 def test_verifier_prechecks():

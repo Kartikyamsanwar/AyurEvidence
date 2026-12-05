@@ -194,7 +194,8 @@ cd frontend; npm run dev                                                     # h
   Qdrant `localhost:6333` (dashboard `/dashboard`), Neo4j bolt `localhost:7687`, browser `http://localhost:7474`
   (user `neo4j`). Credentials are local-dev values in `.env`.
 * **Docker alternative**: `docker compose up -d` uses `docker-compose.yml` (same ports and credentials). Docker
-  Desktop on this laptop currently crashes on a stale socket file, so the portable install is the default here.
+  Compose pins PostgreSQL 16, Qdrant 1.12.4, and Neo4j 5.24; the portable local stack may use different versions.
+  Docker Desktop on this laptop currently crashes on a stale socket file, so the portable install is the default here.
 * **LLM**: `.env` ships with `LLM_PROVIDER=offline`, which runs an extractive synthesizer and a heuristic verifier, so
   everything works without a key. For real LLM runs, set `LLM_PROVIDER=groq` and `GROQ_API_KEY=…` (free tier at
   console.groq.com), or `gemini` + `GEMINI_API_KEY`.
@@ -214,6 +215,14 @@ cd backend
 .\.venv\Scripts\python -m scripts.check_traditional_claims          # seed claims vs IMPPAT (§3.2)
 .\.venv\Scripts\python -m scripts.run_eval --conditions A B C D --limit 10
 .\.venv\Scripts\python -m pytest -q
+```
+
+### Tests
+
+Run the backend tests from the `backend/` directory:
+
+```powershell
+python -m pytest -q
 ```
 
 ## 5. Evaluation metrics
@@ -236,6 +245,7 @@ backend/
   app/analysis/     Prakriti analytics (Data Analysis agent)
   app/evaluation/   metrics + runner for conditions A–D
   data/seed/        curated terminology + graph seed (knowledge.json)
+  tests/            database-independent backend unit tests
   scripts/          seed_all, run_eval, import_prakriti, bulk_pubmed, import_imppat, import_sider,
                     import_evalsets, index_pending, check_traditional_claims
   data/raw/         cached bulk downloads (IMPPAT, SIDER, MedQuAD, PubMedQA); not redistributed

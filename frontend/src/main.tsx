@@ -29,7 +29,7 @@ function App() {
             <div className="brand-sub">Multi-agent evidence comparison</div>
           </div>
         </div>
-        <nav className="nav">
+        <nav className="nav" aria-label="Main navigation">
           {NAV.map((n) => (
             <NavLink key={n.to} to={n.to} end={n.end}>
               {n.label}
